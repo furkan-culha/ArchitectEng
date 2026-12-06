@@ -89,9 +89,6 @@ npm run dev
 
 Terminalde gösterilen yerel adresi tarayıcında açarak projeyi görüntüleyebilirsin.
 
-## 🎓 Hakkımda
-
-Kocaeli Üniversitesi Elektrik Mühendisliği mezunuyum. Geleneksel mühendislik çözümlerini modern yazılım teknolojileriyle (Frontend ve IoT) birleştirerek endüstriyel dijitalleşme süreçlerine katkı sağlamayı hedefliyorum.
 
 ## 📝 Geliştirme Notları
 
