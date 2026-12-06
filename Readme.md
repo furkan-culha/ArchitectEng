@@ -26,8 +26,8 @@ Projeyi yerel bilgisayarınızda çalıştırmak için şu adımları izleyin:
 Depoyu klonlayın:
 
 Bash
-git clone https://github.com/kullanici-adiniz/proje-adiniz.git
-Proje dizinine gidin:
+git clone https://github.com/furkan-culha/ArchitectEng.git
+cd ArchitectEng
 
 Bash
 cd proje-adiniz
